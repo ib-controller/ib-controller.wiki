@@ -1,6 +1,3 @@
-# IBController User Guide
------------
-
 > IMPORTANT
 >
 Please note that there are significant changes to the setup procedure for this 
@@ -8,20 +5,19 @@ release of IBController, compared with release 2.14.n.
 >
 Make sure you read the information in the **Scope of this User Guide** section.
 >
-IBController can be used to start TWS running the demo account. However 
+IBController can be used to start TWS running the demo account. However, 
 there are many ways in which the demo account differs from a live or a paper
 trading account, which may occasionally cause some inconvenience. In 
-particular when you login to the demo account you are actually allocated 
-a random account number, and when you log out this account may then be
+particular, when you login to the demo account, you are allocated 
+a random account number, and when you log out, this account may then be
 allocated to another user. Next time you log in to the demo account, you are
 unlikely to be allocated the same account as before, and even if you are given
-the same one, any settings you made last time round will have changed.
-IBController makes no attempt to avoid these situations: they are simply
+the same one, any settings you made last time around will have changed.
+IBController does not attempt to avoid these situations: they are simply
 an inevitable by-product of using the demo system, which is not intended
-for any serious usage.
+for serious usage.
 >
-Note that in the remainder of this document, 'Unix' is used to refer to all
-Unix-derived operating systems, including Linux and OS X.
+Note that in the remainder of this document, 'Unix' is used to refer to all Unix-derived operating systems, including Linux and OS X.
 
 
 ## Introduction
@@ -30,14 +26,14 @@ Unix-derived operating systems, including Linux and OS X.
 ----------------------------
 
 IBController enables Interactive Brokers' Trader Workstation (TWS) and Gateway to
-be run in 'hands-free' mode, so that a user need not be present.  This makes
-possible the deployment of unattended automated trading systems.  
+be run in 'hands-free' mode, so a user does not need to be present. This makes
+the deployment of unattended automated trading systems possible.  
 
 IBController loads TWS or the Gateway and then 'listens' for various events (such 
 as the display of dialogs) that would normally require user intervention. It can then
 automatically take appropriate action on the user's behalf. For example, as well
 as automating the TWS and Gateway login by filling the login dialog with your 
-credentials, it can also deal with TWS's autologoff dialog so that it can keep TWS 
+credentials, it can also deal with TWS's auto logoff dialog to keep TWS 
 running continuously.
 
 Here are some of the things IBController does for you:
