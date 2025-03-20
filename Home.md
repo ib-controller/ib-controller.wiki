@@ -45,7 +45,7 @@ Developers may wish to embed IBController for integration testing convenience
 User Guide
 ----------
 
-Please see the [IBController User Guide](userguide.md) for installation and
+Please see the [IBController User Guide](https://github.com/ib-controller/ib-controller/wiki/User-Guide) for installation and
 usage instructions. The User Guide is also included as a PDF file in the 
 download ZIP.
 
@@ -85,7 +85,7 @@ Contributing
 ------------
 
 We welcome your involvement and contributions! Please read the
-[contributor guidelines](CONTRIBUTING.md), and send us a 
+[contributor guidelines](https://github.com/ib-controller/ib-controller/wiki/Contributing), and send us a 
 [pull request](../../pulls).
 
 We also thank past contributors to the original SourceForge project: Richard
