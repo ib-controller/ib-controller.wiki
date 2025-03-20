@@ -86,11 +86,11 @@ Contributing
 
 We welcome your involvement and contributions! Please read the
 [contributor guidelines](https://github.com/ib-controller/ib-controller/wiki/Contributing), and send us a 
-[pull request](../../pulls).
+[pull request](https://github.com/ib-controller/ib-controller/pulls).
 
 We also thank past contributors to the original SourceForge project: Richard
 King, Steven Kearns and Ken Geis. Plus of course all those on our GitHub
-[contributor list](../../graphs/contributors).
+[contributor list](https://github.com/ib-controller/ib-controller/graphs/contributors).
 
 License
 -------
