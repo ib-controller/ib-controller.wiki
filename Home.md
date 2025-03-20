@@ -1,8 +1,9 @@
+**Open the [user guide](https://github.com/ib-controller/ib-controller/wiki/User-Guide) wiki page to get started.**
+
 **Download the
 [latest official release](https://github.com/ib-controller/ib-controller/releases/latest)
 here**
 
-Open the [user guide](https://github.com/ib-controller/ib-controller/wiki/User-Guide) wiki page to get started.
 
 IBController provides hands-free operation of
 [Interactive Brokers](https://www.interactivebrokers.com)
